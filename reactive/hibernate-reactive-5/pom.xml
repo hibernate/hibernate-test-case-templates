@@ -9,7 +9,7 @@
 
     <properties>
         <version.junit-jupiter>5.11.4</version.junit-jupiter>
-        <version.org.hibernate.reactive>5.1.0.CR2</version.org.hibernate.reactive>
+        <version.org.hibernate.reactive>5.1.0.CR3</version.org.hibernate.reactive>
         <version.org.assertj.assertj-core>3.27.7</version.org.assertj.assertj-core>
         <version.io.vertx>5.2.3</version.io.vertx>
         <version.org.testcontainers>2.0.5</version.org.testcontainers>
@@ -169,7 +169,7 @@
         <dependency>
             <groupId>com.microsoft.sqlserver</groupId>
             <artifactId>mssql-jdbc</artifactId>
-            <version>13.6.2.jre11</version>
+            <version>13.6.3.jre11</version>
             <scope>test</scope>
         </dependency>
     </dependencies>
